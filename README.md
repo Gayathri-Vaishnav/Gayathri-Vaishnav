@@ -105,7 +105,7 @@
 
 📧 Email: gayathripv031@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: www.linkedin.com/in/gayathri-vaishnav-0b9742356
 
 
 ---
