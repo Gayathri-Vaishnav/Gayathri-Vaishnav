@@ -73,23 +73,49 @@
 
 ---
 
-## 📊 GitHub Stats
+<div align="center">
+  <h2>📊 GitHub Stats</h2>
 
-<p align="center">
+  <!-- General Stats Card -->
+  <table>
+    <tr>
+      <th colspan="2" align="center">Gayathri's GitHub Stats</th>
+    </tr>
+    <tr>
+      <td>🔄 Total Commits:</td>
+      <td><b>430</b></td>
+    </tr>
+    <tr>
+      <td>🔀 Total PRs:</td>
+      <td><b>18</b></td>
+    </tr>
+    <tr>
+      <td> Issues Closed:</td>
+      <td><b>12</b></td>
+    </tr>
+    <tr>
+      <td> Contributed to:</td>
+      <td><b>16 repos</b></td>
+    </tr>
+  </table>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gayathri-Vaishnav&show_icons=true&theme=tokyonight"/>
+  <br/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Gayathri-Vaishnav&theme=tokyonight"/>
+  <!-- Streak Stats Custom Badges -->
+  <p>
+    <img src="https://img.shields.io/badge/Total_Contributions-450-7aa2f7?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26" alt="Total Contributions" />
+    <img src="https://img.shields.io/badge/Current_Streak-14_Days-bb9af7?style=for-the-badge&logo=fire&logoColor=orange&labelColor=1a1b26" alt="Current Streak" />
+    <img src="https://img.shields.io/badge/Longest_Streak-32_Days-7dcfff?style=for-the-badge&logo=target&logoColor=white&labelColor=1a1b26" alt="Longest Streak" />
+  </p>
 
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gayathri-Vaishnav&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
+  <!-- Top Languages Custom Badges -->
+  <p>
+    <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/C++-F34B7D?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
+    <img src="https://img.shields.io/badge/HTML-CSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML/CSS" />
+  </p>
+</div>
 
 ## 🌟 Currently Working On
 
