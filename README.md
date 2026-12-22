@@ -164,14 +164,19 @@
 <h2>contributions</h2>
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/E11D48/Gayathri-Vaishnav" width="100%" alt="Gayathri's Crimson Contribution Graph" />
+  <!-- Custom Contribution Graph (edit the number on line 13 of assets/contributions.svg) -->
+  <img src="./assets/contributions.svg" width="100%" alt="Gayathri's Crimson Contribution Graph" />
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gayathri-Vaishnav&theme=dark&background=140c0f&border=2a181e&ring=E11D48&fire=FB7185&currStreakLabel=E11D48&sideLabels=D6D3D1&currStreakNum=F5F5F4&sideNums=F5F5F4&dates=78716C&hide_border=false" alt="GitHub Streak" />
-</div>
+<!-- Custom Obsidian & Crimson Streak / Stats Cards (edit any number after the dash) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/TOTAL_CONTRIBUTIONS-1,842-E11D48?style=for-the-badge&logo=github&logoColor=F5F5F4&labelColor=140c0f" alt="Total Contributions" />
+  <img src="https://img.shields.io/badge/CURRENT_STREAK-45_DAYS-FB7185?style=for-the-badge&logo=fire&logoColor=F59E0B&labelColor=140c0f" alt="Current Streak" />
+  <img src="https://img.shields.io/badge/LONGEST_STREAK-112_DAYS-F59E0B?style=for-the-badge&logo=target&logoColor=F5F5F4&labelColor=140c0f" alt="Longest Streak" />
+</p>
+
 
 <br/>
 
