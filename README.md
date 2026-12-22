@@ -57,7 +57,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/constellation.png" width="100%" alt="Project Constellation" />
+  <img src="./assets/constellationdiag.png" width="100%" alt="Project Constellation" />
 </div>
 
 <br/>
