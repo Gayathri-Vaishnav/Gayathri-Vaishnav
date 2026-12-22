@@ -57,9 +57,8 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/constellationdiag.png" width="100%" alt="Project Constellation" />
+  <img src="./assets/constellationdiag.png" width="780" height="720" alt="Project Constellation" />
 </div>
-
 <br/>
 
 <h2 id="featured-builds">featured builds</h2>
